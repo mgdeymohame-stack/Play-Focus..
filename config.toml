@@ -1,0 +1,4 @@
+project_id = "playfocus"
+
+[functions.send-proximity]
+verify_jwt = false

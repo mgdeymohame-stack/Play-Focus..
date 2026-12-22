@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap');
+
+html {
+  direction: rtl;
+}
+
+body {
+  font-family: var(--app-font, 'Cairo', system-ui, sans-serif);
+  background: var(--app-bg, #0a0118);
+  color: var(--app-text, #f5f3ff);
+  line-height: 1.6;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur;
+  }
+  .btn-primary {
+    border-radius: var(--btn-radius, 0.75rem);
+    @apply bg-gradient-to-l from-fuchsia-600 to-violet-600 px-5 py-2.5 font-bold text-white transition hover:opacity-90 active:scale-95 disabled:opacity-50;
+  }
+  .btn-ghost {
+    border-radius: var(--btn-radius, 0.75rem);
+    @apply border border-white/15 px-5 py-2.5 font-bold text-violet-200 transition hover:bg-white/10 active:scale-95;
+  }
+  .input {
+    @apply w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-white placeholder-violet-300/50 outline-none transition focus:border-fuchsia-500 focus:ring-2 focus:ring-fuchsia-500/30;
+  }
+  .label {
+    @apply mb-1 block text-sm font-bold text-violet-200;
+  }
+  .badge {
+    @apply rounded-full px-3 py-1 text-xs font-bold;
+  }
+  .accent-text {
+    color: var(--app-accent, #d946ef);
+  }
+  .accent-bg {
+    background-color: var(--app-accent, #d946ef);
+  }
+}
